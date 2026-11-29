@@ -275,3 +275,15 @@ p,li{overflow-wrap:break-word}
 .rprice-section .simple_text p{color:#5a6068}
 /* 28.11: заголовки дней на телефоне – длинное слово («МЛЕКОПИТАЮЩИМИ», «НОВОРОЖДЁННЫМИ») помещается целиком, без разрыва */
 @media (max-width:480px){.raccordion_ttl{font-size:clamp(16px,calc((100vw - 120px)/12.4),24px)!important}}
+/* 29.11: отзывы гостей на страницах программ – карточки вместо пустого экрана со ссылкой */
+.rreviews.zl-has-reviews{padding-bottom:240px}
+.rreviews.zl-has-reviews .rreviews_bird{display:none}
+.zl-reviews{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr);gap:24px;margin-top:40px;flex:0 1 953px;width:100%}
+@media (min-width:768px){.zl-reviews{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.zl-review{margin:0;background:#fff;border-radius:4px;padding:36px 36px 28px;box-shadow:0 12px 32px rgba(48,55,63,.08);display:flex;flex-direction:column;justify-content:space-between}
+.zl-review blockquote{margin:0;font-size:18px;line-height:1.6;color:#30373f}
+.zl-review blockquote p{margin:0}
+.zl-review figcaption{margin-top:24px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;font-size:14px;line-height:1.4}
+.zl-review-name{color:#ab7c35;font-weight:600}
+.zl-review-src{color:#5a6068}
+@media (max-width:767px){.rreviews.zl-has-reviews{padding-bottom:180px}.zl-reviews{margin-top:24px;gap:16px}.zl-review{padding:26px 22px 22px}.zl-review blockquote{font-size:16px}}
