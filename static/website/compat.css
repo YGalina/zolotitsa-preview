@@ -339,7 +339,7 @@ p,li{overflow-wrap:break-word}
 @media (min-width:1024px){.raccordion--plan .raccordion_image{position:sticky;top:120px;align-self:flex-start}}
 .raccordion--plan .raccordion_slide img{width:100%;aspect-ratio:3/2;object-fit:cover}
 /* трансфер: название вкладки не касается значка */
-.rtabs--transfer .rtabs_ttl{margin-right:14px}
+@media (min-width:768px){.rtabs--transfer .rtabs_ttl{margin-right:14px}}
 /* хлебные крошки читаются и на светлом снимке */
 .rmain-page .breadcrumb-item a,.rmain-page .breadcrumb-item span{text-shadow:0 1px 4px rgba(0,0,0,.55)}
 /* услуги: фото остаётся рядом с длинным текстом – без пустой левой колонки */
