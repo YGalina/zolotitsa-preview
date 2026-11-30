@@ -482,3 +482,11 @@ input::placeholder,textarea::placeholder{font-size:14px!important}
 
 /* «Программы»: при нечётном числе карточек последняя – во всю ширину ряда */
 .rprograms_loop .rprograms_itm:last-child:nth-child(odd){width:100%}
+
+/* 30.11 вечер: просмотр всех страниц */
+/* главная, слайдер анонсов – без кремового прямоугольника у стрелок */
+.section-announcing .squere_line{display:none}
+/* галерея программы из одного кадра – без стрелок */
+.raccordion_slider-nav:has(.total-slides:only-child){}
+/* подвал на телефоне – нижние строки по центру с отступом */
+@media (max-width:767px){.dev-info{display:flex;justify-content:center;text-align:center;margin-top:12px}.dev-info_txt br{display:none}}
