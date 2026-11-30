@@ -386,3 +386,99 @@ p,li{overflow-wrap:break-word}
 .head_service_image_wrapper.descr_image_wrapper .head_descr_image_slider .slick-list{overflow:hidden!important}
 /* подписи карточек номеров – не мельче 14 px */
 .features_programm .features_block__subtitle{font-size:14px;line-height:1.4;margin-top:4px}
+
+/* Codex 30.11: точечные исправления карточек, форм и навигации */
+/* На главной и в английской версии убираем отрицательные поля ряда программ. */
+.section-programs .program_blocks{margin-left:0;margin-right:0}
+/* На телефоне строка копирайта сохраняет поле с обеих сторон. */
+@media (max-width:600px){.footer_copy{right:20px;max-width:calc(100% - 40px)}}
+/* Плейсхолдеры во всех формах остаются читаемыми на узком экране. */
+input::placeholder,textarea::placeholder{font-size:14px!important}
+/* В формах значок возле поля сообщения отличается от значка имени. */
+.form_element:has(textarea) .fe_img img,.form_element:has(textarea) .fe_img svg{display:none!important}
+/* Золотой контур сообщения использует цвет существующих значков формы. */
+.form_element:has(textarea) .fe_img::before{content:"";display:block;width:16px;height:16px;margin:0 auto;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23ab7c35' stroke-width='1.5' stroke-linejoin='round'%3E%3Cpath d='M2 3.5h16v10H8l-4 3v-3H2z'/%3E%3Cpath d='M5 7h10M5 10h7'/%3E%3C/svg%3E")}
+/* На английской главной заголовок анонсов и стрелки получают отдельные строки. */
+@media (max-width:600px){/* Заголовок и стрелки переходят на новую строку при нехватке места. */.section-announcing .heading_sides{flex-wrap:wrap;gap:15px}/* Отменяем старый верхний отступ у стрелок. */.section-announcing .heading_sides>:not(:first-child){margin-top:0}}
+/* Codex 30.11: общие карточки, декор и поля */
+/* Главная и EN: оставляем рисунок птицы у края, в стороне от основного текста. */
+.section-about .wide_right_bg[data-back*="cta_decor.png"]{background-size:100px auto!important;background-position:right 8px bottom 8px!important}
+/* Эко-отель: уменьшаем белуху и оставляем её у нижнего края фона. */
+.section-about .wide_right_bg[data-back*="dekor_dolphin.png"]{background-size:110px auto!important;background-position:right 8px bottom 8px!important}
+/* Карточки программ: изображения и кремовые описания выровнены по высоте. */
+.section-programs .program_block_col{display:flex;flex-direction:column}
+/* Карточки программ: подпись остаётся в потоке и занимает одинаковую высоту. */
+.section-programs .process_block_hover{position:relative;bottom:auto;opacity:1;flex:1 1 auto;max-height:none}
+/* Карточки программ: линия остаётся рядом с названием при переносе текста. */
+.section-programs .process_block_title{display:flex!important;align-items:flex-start;gap:12px}
+/* Карточки программ: длина линии не сжимает и не переносит название отдельно. */
+.section-programs .process_block_title:after{flex:0 0 50px;width:50px;margin:0.6em 0 0}
+/* Эко-отель: название без отдельной ссылки переносим с фотографии в описание. */
+.section-programs .program_block_col:not(:has(.process_block_title)) .program_block_side_title{top:calc(100% + 24px);right:auto;left:25px;transform:none;z-index:2;padding:0;color:#ab7c35;font-size:22px;line-height:1.2;letter-spacing:0;max-width:calc(100% - 50px)}
+/* Эко-отель: резервируем место под перенесённое название программы. */
+.section-programs .program_block_col:not(:has(.process_block_title)) .process_block_hover{padding-top:85px}
+/* Эко-отель и «Когда посетить»: заголовки разделов читаемы на телефоне. */
+@media(max-width:600px){.section-about:has([data-back*="dekor_dolphin"]) .about_content_side .main_title,.section-about:has([data-back*="service_decor2"]) .about_content_side .main_title{font-size:min(35px,9vw);line-height:1.15}}
+/* Подвал: сокращаем верхнее поле перед колонками ссылок на компьютере. */
+@media(min-width:992px){.footer_right{padding-top:48px}}
+/* Контакты: край сообщения совпадает с полями строки выше. */
+.contact-form_input--full{width:calc(100% - 24px)}
+/* Контакты: заголовок формы использует золотой цвет заголовков сайта. */
+.contact-form_ttl{color:#c38f41}
+/* Эко-отель: поднимаем название над кремовым описанием, а не прячем его за ним. */
+.section-programs .program_block_col:not(:has(.process_block_title)) .program_block{z-index:2}
+/* Карточки программ в одном ряду: описания начинаются после двух строк заголовка. */
+@media(min-width:768px){.section-programs .process_block_title{min-height:2.4em}}
+/* Номера и услуги: сама страница уже начинается ниже шапки, второй отступ не нужен. */
+@media(max-width:767px){.section-head:has(.head_service_image_wrapper){padding-top:0}}
+/* Экскурсии: возвращаем переносы строк продолжительности, стоимости и группы. */
+@media(max-width:767px){.menu_item_body .simple_text br{display:inline!important}}
+/* Codex 30.11: цены, анонсы и программа рыбалки */
+/* Ресторан: немного кадрируем существующее фото, скрывая чёрный край снимка. */
+.menu_item_image[data-background-image$="/food-smoked.jpg"]{background-size:auto 104%!important}
+/* Страницы анонсов: фото занимает ширину той же колонки, что и текст. */
+.section-articles .content_side-full-width .article_row_image img{display:block;width:100%;height:auto}
+/* Программы: пояснение стоимости отделено от фото и ценовой строки. */
+.rprice-section .rprogram_rooms + .simple_text{margin-top:24px}
+/* Программы: на телефоне кнопки стоимости имеют единый край, ширину и промежуток. */
+@media(max-width:767px){/* Выстраиваем кнопки друг под другом с промежутком. */.rprice-section .simple_text p:has(> .rbtn){display:flex;flex-direction:column;align-items:stretch;gap:12px}/* Каждая кнопка занимает одинаковую ширину. */.rprice-section .simple_text p > .rbtn{width:100%;margin-left:0!important;text-align:center}}
+/* Программы: подписи питания и цены помещаются в одну строку на телефоне. */
+@media(max-width:767px){/* Название питания остаётся в одну строку. */.rprogram_rooms-name{width:auto;flex:1 1 auto;min-width:0;white-space:nowrap}/* Цена занимает необходимое место рядом с названием. */.rprogram_rooms-price{width:auto;flex:0 0 auto;font-size:clamp(18px,5.5vw,22px)}}
+/* Рыбалка: выделения в тексте и цены набраны основным размером текста. */
+.zl-fishing-layout .raccordion--plan .raccordion_text strong{font-size:inherit;line-height:inherit}
+/* Рыбалка: элементы списков «В стоимость входит» получают видимые маркеры. */
+.zl-fishing-layout .raccordion--plan .raccordion_text ul{list-style:disc outside;padding-left:24px;margin:0 0 12px}
+/* Рыбалка: каждый пункт включённых услуг остаётся отдельной строкой. */
+.zl-fishing-layout .raccordion--plan .raccordion_text li{display:list-item;list-style:disc outside}
+/* Рыбалка: в описании бани сохраняются явные переносы на мобильных экранах. */
+.zl-fishing-layout .raccordion_content--without-images .raccordion_text br{display:inline!important}
+/* Рыбалка: фотография в карточке программы заполняет ширину колонки. */
+.zl-fishing-layout .raccordion--plan .raccordion_slider,.zl-fishing-layout .raccordion--plan .raccordion_slide{width:100%}
+/* «Номера»: убираем дополнительный внешний и внутренний отступ перед первым фото. */
+@media(max-width:767px){.section-about--gallery.first_screen_offset{margin-top:0;padding-top:0}}
+/* «О лодже»: лента размещения начинается на том же поле, что и соседние блоки. */
+@media(max-width:600px){/* Убираем отрицательное поле ленты. */.zl-place__track{margin-left:0;margin-right:0}/* Первая карточка начинается от поля контейнера. */.zl-place__track>:first-child{margin-left:0}}
+/* Программы: одна или две фотографии заполняют ряд и остаются по центру на компьютере. */
+@media(min-width:1024px){.rgallery_slider .slick-track:has(> .slick-slide:only-child),.rgallery_slider .slick-track:has(> .slick-slide:nth-child(2):last-child){display:flex;justify-content:center;width:100%!important;transform:none!important}/* Одно фото размещаем по центру ряда. */.rgallery_slider .slick-track:has(> .slick-slide:only-child) > .slick-slide{width:min(100%,850px)!important;margin:0}/* Два фото делят доступный ряд. */.rgallery_slider .slick-track:has(> .slick-slide:nth-child(2):last-child) > .slick-slide{width:calc(50% - 12px)!important;margin:0 12px 0 0}}
+/* Анонсы: заголовки до трёх строк оставляют единый уровень текста на 1024–1920 px. */
+@media(min-width:1600px){.service_blocks .announcing_block_head{min-height:120px}}
+/* Codex 30.11: читаемость подписей на телефоне */
+/* Подписи кнопок, дат и согласия в формах не меньше 14 px. */
+@media(max-width:767px), (orientation:landscape) and (max-height:500px){.arrow_btn span,.date_block span,.main_btn_inner,.main_btn_inner span,.mfv_checker_text,.mfv_checker_text a,.wpcf7-list-item-label,.wpcf7-list-item-label a,.zl-book-cta__btn{font-size:14px!important}}
+/* Текст карточек и пояснения разделов на телефоне не уменьшаются ниже 14 px. */
+@media(max-width:767px), (orientation:landscape) and (max-height:500px){.why_we__body p,.placement_line_head p,.section-cta .heading_sides>p,.section-programs .heading_sides>p,.announcing_block_text,.announcing_subtitle,.rprograms_itm-inf-txt,.under-rrl_label,.breadcrumb-item,.breadcrumb-item a,.breadcrumb-item span{font-size:14px!important;line-height:1.4}}
+/* В подвале копирайт и подпись разработчика читаются на мобильном экране. */
+@media(max-width:767px), (orientation:landscape) and (max-height:500px){.footer_copy,.footer_copy a,.dev-info_txt{font-size:14px!important;line-height:1.4!important}}
+/* Уведомление cookie и его ссылки не меньше 14 px на телефоне. */
+@media(max-width:767px), (orientation:landscape) and (max-height:500px){#cookie-notice .cookie-notice-container,#cookie-notice #cn-notice-text,#cookie-notice #cn-notice-text a,#cookie-notice .cn-button{font-size:14px!important;line-height:1.35!important}}
+/* Эко-отель: подпись к маршрутам также остаётся не меньше 14 px. */
+@media(max-width:767px), (orientation:landscape) and (max-height:500px){.section-placement .heading_sides>p{font-size:14px!important;line-height:1.4}}
+/* Горизонтальный телефон: пояснения первого экрана и меню программы не мельче 14 px. */
+@media(orientation:landscape) and (max-height:500px){.rmain-slider:has(.zolotitsa-hero-video) .zl-hero-lead,.rmain-slider:has(.zolotitsa-hero-video) .zl-hero-forbes span,.ranchor_menu-itm a{font-size:14px!important}}
+/* Форма обратной связи: пояснение под заголовком не мельче 14 px на телефоне. */
+@media(max-width:767px), (orientation:landscape) and (max-height:500px){.modal_head p{font-size:14px!important;line-height:1.4}}
+/* Страницы номеров: список оснащения читается на телефоне. */
+@media(max-width:767px), (orientation:landscape) and (max-height:500px){.description_list li{font-size:14px!important;line-height:1.4}}
+
+/* «Программы»: при нечётном числе карточек последняя – во всю ширину ряда */
+.rprograms_loop .rprograms_itm:last-child:nth-child(odd){width:100%}
