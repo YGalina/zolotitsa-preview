@@ -490,3 +490,10 @@ input::placeholder,textarea::placeholder{font-size:14px!important}
 .raccordion_slider-nav:has(.total-slides:only-child){}
 /* подвал на телефоне – нижние строки по центру с отступом */
 @media (max-width:767px){.dev-info{display:flex;justify-content:center;text-align:center;margin-top:12px}.dev-info_txt br{display:none}}
+/* 30.11 вечер: золотые рисунки не лежат под текстом и логотипом */
+@media (max-width:767px){.wide_right_bg{background-image:none!important}}
+.about_left_top_decor{margin-top:150px}
+/* «О лодже»: след лап у левого края не заходит под логотип в шапке */
+img.about_left_top_decor[src*="about_left_top_decor.png"],img.about_left_top_decor[data-src*="about_left_top_decor.png"]{display:none}
+/* круглые кнопки на кремовом фоне: стрелка видна (золото) */
+.about_content_side .arrow_btn_ico img{filter:brightness(0) saturate(100%) invert(52%) sepia(48%) saturate(560%) hue-rotate(3deg) brightness(90%)}
