@@ -353,7 +353,7 @@ p,li{overflow-wrap:break-word}
 /* постраничная навигация – крупнее, удобно нажимать */
 .wp-pagenavi a,.wp-pagenavi span{font-size:16px!important;min-width:36px;min-height:36px;display:inline-flex!important;align-items:center;justify-content:center}
 /* кнопка формы в одну строку */
-.form_element .arrow_btn span{white-space:nowrap}
+@media (min-width:1200px){.form_element .arrow_btn span{white-space:nowrap}}
 /* «Анонсы»: лиса не заходит на текст */
 .wide_right_bg[data-back*="dekor_fox"]{background-size:300px auto!important;background-position:right 2rem bottom 1rem!important}
 @media (max-width:991px){.wide_right_bg[data-back*="dekor_fox"]{background-image:none!important}}
@@ -384,3 +384,5 @@ p,li{overflow-wrap:break-word}
 .zl-service .simple_text a{text-decoration:none;color:#c38f41}
 /* первый экран СПА: без полоски соседнего слайда у левого края */
 .head_service_image_wrapper.descr_image_wrapper .head_descr_image_slider .slick-list{overflow:hidden!important}
+/* подписи карточек номеров – не мельче 14 px */
+.features_programm .features_block__subtitle{font-size:14px;line-height:1.4;margin-top:4px}
