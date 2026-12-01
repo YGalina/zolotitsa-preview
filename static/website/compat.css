@@ -504,3 +504,7 @@ img.about_left_top_decor[src*="about_left_top_decor.png"],img.about_left_top_dec
 /* spa-rows 01.12 */
 .zl-service .article_row+.article_row{margin-top:72px}
 @media (max-width:767px){.zl-service .article_row+.article_row{margin-top:40px}}
+
+/* карта маршрутов 01.12 */
+.zl-route-map{margin:0 auto 64px;max-width:1100px}.zl-route-map img{display:block;width:100%;height:auto;border-radius:2px}
+@media (max-width:767px){.zl-route-map{margin-bottom:32px}}
