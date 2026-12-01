@@ -500,3 +500,7 @@ img.about_left_top_decor[src*="about_left_top_decor.png"],img.about_left_top_dec
 
 /* СПА 30.11: время и цена процедуры – золотом */
 .zl-spa-price{color:#c38f41;font-weight:600}
+
+/* spa-rows 01.12 */
+.zl-service .article_row+.article_row{margin-top:72px}
+@media (max-width:767px){.zl-service .article_row+.article_row{margin-top:40px}}
