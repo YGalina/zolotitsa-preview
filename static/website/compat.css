@@ -508,3 +508,6 @@ img.about_left_top_decor[src*="about_left_top_decor.png"],img.about_left_top_dec
 /* карта маршрутов 01.12 */
 .zl-route-map{margin:0 auto 64px;max-width:1100px}.zl-route-map img{display:block;width:100%;height:auto;border-radius:2px}
 @media (max-width:767px){.zl-route-map{margin-bottom:32px}}
+
+/* 02.12: полный логотип и на телефоне – подзаголовок под названием, высота шапки не меняется */
+@media (max-width:1024px){.rmenu_logo .rmenu_logo-txt{position:relative}.rmenu_logo .rmenu_logo-sttl{display:block!important;position:absolute;left:0;top:100%;margin-top:2px;font-size:5.6px;line-height:6.4px;white-space:nowrap}.rmenu_logo .rmenu_logo-sttl br{display:inline!important}}
